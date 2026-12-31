@@ -1,8 +1,10 @@
 # Terraform Associate Notes
 
-Personal study notes for the **HashiCorp Certified: Terraform Associate (004)** exam, built with [Quartz v5](https://quartz.jzhao.xyz/).
+> [!IMPORTANT]
+> **These notes have moved to [notes.ruicoelho.dev/terraform-associate](https://notes.ruicoelho.dev/terraform-associate/).**
+> This repository is no longer updated. The notes are now in [user-cube/notes](https://github.com/user-cube/notes): to report a mistake or suggest a change, use that repository.
 
-Published at: [terraform-associate-notes.ruicoelho.dev](https://terraform-associate-notes.ruicoelho.dev)
+Personal study notes for the **HashiCorp Certified: Terraform Associate (004)** exam, built with [Quartz v5](https://quartz.jzhao.xyz/).
 
 ---
 
